@@ -1,0 +1,64 @@
+{
+  "tombstones": [
+    {
+      "id": "1",
+      "projectName": "jQuery-Mobile-Todo",
+      "originalAuthor": "前端小张",
+      "causeOfDeath": "product_decision",
+      "description": "一个用jQuery Mobile写的Todo App，当时觉得移动端是未来，结果老板说要All in React Native。还记得那个年代，jQuery Mobile是移动开发的标配，每个人都在讨论响应式设计，结果React Native一来，一切都变了。",
+      "epitaph": "RIP jQuery Mobile，2015年的移动端梦想",
+      "age": "8个月",
+      "language": "JavaScript",
+      "linesOfCode": 2340,
+      "dateOfDeath": "2016-03-15",
+      "upvotes": 233,
+      "tags": ["jQuery", "移动端", "青春"],
+      "finalWords": "下辈子我要投胎成React"
+    },
+    {
+      "id": "2",
+      "projectName": "Cron-Job-Monitor",
+      "originalAuthor": "运维老王",
+      "causeOfDeath": "rewritten",
+      "description": "用Bash写的定时任务监控脚本，200行代码监控了公司300多台服务器的定时任务。后来来了个Go语言的狂热粉丝，说Bash不是正统，非要用Go重写。结果Go版本装了6个依赖包，编译了10分钟，运行时还崩了两次。",
+      "epitaph": "200行Bash vs 5000行Go，我输了",
+      "age": "3年2个月",
+      "language": "Shell",
+      "linesOfCode": 234,
+      "dateOfDeath": "2023-11-20",
+      "upvotes": 567,
+      "tags": ["运维", "Bash", "黑魔法", "上古代码"],
+      "finalWords": "grep awk sed，永远的神"
+    },
+    {
+      "id": "3",
+      "projectName": "AngularJS-Admin",
+      "originalAuthor": "全栈小明",
+      "causeOfDeath": "pivot",
+      "description": "Angular 1.x写的后台管理系统，从设计到实现花了3个月，拿到了部门的年度最佳项目奖。Angular 2发布那天，我还在写最后一个新功能。第二天，CTO发来邮件：'我们决定升级到Angular 2'。我看着满屏幕的$scope，感觉自己的青春也跟着去了。",
+      "epitaph": "Angular 2发布会当天，我的Angular 1代码也跟着去世了",
+      "age": "1年3个月",
+      "language": "TypeScript",
+      "linesOfCode": 8934,
+      "dateOfDeath": "2016-10-05",
+      "upvotes": 1205,
+      "tags": ["AngularJS", "后悔", "前端", "年度最佳"],
+      "finalWords": "我再也不追新版本了"
+    },
+    {
+      "id": "4",
+      "projectName": "Flash-Game-Engine",
+      "originalAuthor": "游戏老张",
+      "causeOfDeath": "deprecated",
+      "description": "用ActionScript 3写的一个2D游戏引擎，支持物理引擎、骨骼动画、粒子系统。2012年我们用它做了5款页游，每款都有百万级用户。Steve Jobs的一篇檄文，Adobe的一个公告，Flash就那么去了。我的代码也跟着进了历史垃圾堆。",
+      "epitaph": "Flash Player去世那天，我的游戏引擎也关了机",
+      "age": "4年",
+      "language": "ActionScript",
+      "linesOfCode": 15432,
+      "dateOfDeath": "2020-12-31",
+      "upvotes": 2341,
+      "tags": ["Flash", "游戏", "页游", "爷青回"],
+      "finalWords": "HTML5，夺妻之仇不共戴天"
+    }
+  ]
+}

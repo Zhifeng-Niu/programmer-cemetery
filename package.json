@@ -1,0 +1,41 @@
+{
+  "name": "programmer-cemetery",
+  "version": "1.0.0",
+  "description": "🪦 程序员墓地 - 纪念所有死掉的代码",
+  "main": "dist/index.js",
+  "bin": {
+    "programmer-cemetery": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node bin/cli.js",
+    "dev": "ts-node bin/cli.ts",
+    "add": "ts-node bin/cli.ts add",
+    "list": "ts-node bin/cli.ts list",
+    "stats": "ts-node bin/cli.ts stats",
+    "web": "ts-node bin/web.ts"
+  },
+  "keywords": [
+    "programmer",
+    " cemetery",
+    " dead-code",
+    " humor",
+    " terminal"
+  ],
+  "author": "Hoooo Gao",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stbz/programmer-cemetery"
+  },
+  "bugs": {
+    "url": "https://github.com/stbz/programmer-cemetery/issues"
+  },
+  "homepage": "https://github.com/stbz/programmer-cemetery",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0",
+    "uuid": "^9.0.0"
+  }
+}
